@@ -1,0 +1,229 @@
+[browser] The final argument passed to useEffect changed size between renders. The order and size of this array must remain constant.
+
+Previous: [[object Object], , 1780722550109]
+Incoming: [[object Object], ] 
+    at areHookInputsEqual (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:4604:56)
+    at updateEffectImpl (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:5300:50)
+    at Object.useEffect (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:15568:13)
+    at exports.useEffect (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_1amofcm._.js:1722:36)
+    at ShogiBoard (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/_06-j1g9._.js?id=%255Bproject%255D%252Fcomponents%252FShogiBoard.tsx+%255Bapp-client%255D+%2528ecmascript%2529:308:180)
+    at Object.react_stack_bottom_frame (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:15037:24)
+    at renderWithHooksAgain (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:4675:24)
+    at renderWithHooks (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:4626:28)
+    at updateFunctionComponent (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:6081:21)
+    at beginWork (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:6691:24)
+    at runWithFiberInDEV (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:965:74)
+    at performUnitOfWork (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:9555:97)
+    at workLoopSync (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:9449:40)
+    at renderRootSync (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:9433:13)
+    at performWorkOnRoot (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:9061:186)
+    at performSyncWorkOnRoot (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:10263:9)
+    at flushSyncWorkAcrossRoots_impl (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:10179:316)
+    at flushSyncWork$1 (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:9230:86)
+    at Object.scheduleRefresh (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:299:13)
+    at <unknown> (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_1amofcm._.js:391:33)
+    at Set.forEach (<anonymous>)
+    at Object.performReactRefresh (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_1amofcm._.js:384:38)
+    at applyUpdate (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_1amofcm._.js:878:31)
+    at <unknown> (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_1amofcm._.js:886:13) (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_096_9a-._.js:4604:56)
+⨯ ./lib/cpu.ts:1:35
+Unexpected token `@`. Expected a string literal
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { resolveGameAction } [36mfrom[0m @/lib/game;
+  [90m  |[0m                                   [31m[1m^[0m
+  [90m2 |[0m [36mimport[0m {
+  [90m3 |[0m   canPromote,
+  [90m4 |[0m   findKing,
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./lib/cpu.ts [Client Component Browser]
+    ./components/ShogiBoard.tsx [Client Component Browser]
+    ./components/ShogiBoard.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./lib/cpu.ts [Client Component SSR]
+    ./components/ShogiBoard.tsx [Client Component SSR]
+    ./components/ShogiBoard.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+[browser] ./lib/cpu.ts:1:35
+Unexpected token `@`. Expected a string literal
+> 1 | import { resolveGameAction } from @/lib/game;
+    |                                   ^
+  2 | import {
+  3 |   canPromote,
+  4 |   findKing,
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./lib/cpu.ts [Client Component Browser]
+    ./components/ShogiBoard.tsx [Client Component Browser]
+    ./components/ShogiBoard.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./lib/cpu.ts [Client Component SSR]
+    ./components/ShogiBoard.tsx [Client Component SSR]
+    ./components/ShogiBoard.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+    at handleErrors (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13951:21)
+    at processMessage (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:14014:21)
+    at WebSocket.handleMessage (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13458:52) (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13951:21)
+[browser] ./lib/cpu.ts:1:35
+Unexpected token `@`. Expected a string literal
+> 1 | import { resolveGameAction } from @/lib/game;
+    |                                   ^
+  2 | import {
+  3 |   canPromote,
+  4 |   findKing,
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./lib/cpu.ts [Client Component Browser]
+    ./components/ShogiBoard.tsx [Client Component Browser]
+    ./components/ShogiBoard.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./lib/cpu.ts [Client Component SSR]
+    ./components/ShogiBoard.tsx [Client Component SSR]
+    ./components/ShogiBoard.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+    at handleErrors (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13951:21)
+    at processMessage (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:14014:21)
+    at WebSocket.handleMessage (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13458:52) (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13951:21)
+[browser] ./lib/cpu.ts:1:35
+Unexpected token `@`. Expected a string literal
+> 1 | import { resolveGameAction } from @/lib/game;
+    |                                   ^
+  2 | import {
+  3 |   canPromote,
+  4 |   findKing,
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./lib/cpu.ts [Client Component Browser]
+    ./components/ShogiBoard.tsx [Client Component Browser]
+    ./components/ShogiBoard.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./lib/cpu.ts [Client Component SSR]
+    ./components/ShogiBoard.tsx [Client Component SSR]
+    ./components/ShogiBoard.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+    at handleErrors (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13951:21)
+    at processMessage (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:14014:21)
+    at WebSocket.handleMessage (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13458:52) (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_0r5nbpw._.js:13951:21)
+⨯ ./lib/cpu.ts:1:35
+Unexpected token `@`. Expected a string literal
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { resolveGameAction } [36mfrom[0m @/lib/game;
+  [90m  |[0m                                   [31m[1m^[0m
+  [90m2 |[0m [36mimport[0m {
+  [90m3 |[0m   canPromote,
+  [90m4 |[0m   findKing,
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./lib/cpu.ts [Client Component Browser]
+    ./components/ShogiBoard.tsx [Client Component Browser]
+    ./components/ShogiBoard.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./lib/cpu.ts [Client Component SSR]
+    ./components/ShogiBoard.tsx [Client Component SSR]
+    ./components/ShogiBoard.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+[browser] Uncaught Error: ./lib/cpu.ts:1:35
+Unexpected token `@`. Expected a string literal
+> 1 | import { resolveGameAction } from @/lib/game;
+    |                                   ^
+  2 | import {
+  3 |   canPromote,
+  4 |   findKing,
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./lib/cpu.ts [Client Component Browser]
+    ./components/ShogiBoard.tsx [Client Component Browser]
+    ./components/ShogiBoard.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./lib/cpu.ts [Client Component SSR]
+    ./components/ShogiBoard.tsx [Client Component SSR]
+    ./components/ShogiBoard.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+    at <unknown> (Error: ./lib/cpu.ts:1:35)
+    at <unknown> (Error: (./lib/cpu.ts:1:35)
+[browser] ./lib/cpu.ts:1:35
+Unexpected token `@`. Expected a string literal
+> 1 | import { resolveGameAction } from @/lib/game;
+    |                                   ^
+  2 | import {
+  3 |   canPromote,
+  4 |   findKing,
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./lib/cpu.ts [Client Component Browser]
+    ./components/ShogiBoard.tsx [Client Component Browser]
+    ./components/ShogiBoard.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./lib/cpu.ts [Client Component SSR]
+    ./components/ShogiBoard.tsx [Client Component SSR]
+    ./components/ShogiBoard.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+    at handleErrors (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2774:21)
+    at processMessage (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2835:28)
+    at <unknown> (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2680:13)
+    at WebSocket.handleMessage (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2325:17) (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2774:21)
+[browser] ./lib/cpu.ts:1:35
+Unexpected token `@`. Expected a string literal
+> 1 | import { resolveGameAction } from @/lib/game;
+    |                                   ^
+  2 | import {
+  3 |   canPromote,
+  4 |   findKing,
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./lib/cpu.ts [Client Component Browser]
+    ./components/ShogiBoard.tsx [Client Component Browser]
+    ./components/ShogiBoard.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./lib/cpu.ts [Client Component SSR]
+    ./components/ShogiBoard.tsx [Client Component SSR]
+    ./components/ShogiBoard.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+    at handleErrors (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2774:21)
+    at processMessage (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2835:28)
+    at <unknown> (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2680:13)
+    at WebSocket.handleMessage (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2325:17) (file://C:/Users/tikuw/OneDrive/デスクトップ/ゲージ将棋/codex-test/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2774:21)
